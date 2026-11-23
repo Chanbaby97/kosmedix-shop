@@ -826,5 +826,17 @@
   "Product": "Exo-PDRN Prismatic+",
   "id": "p69",
   "Routine step": "6 Serum/Ampoule"
+ },
+ {
+  "id": "p70",
+  "Price": "CA$160.00 (esteelauder.ca)",
+  "Why it's trending": "Estée Lauder's new Bio-Exosome treatment lotion extends the cult Advanced Night Repair line; covered as a new launch this month and also stocked at Sephora Canada.",
+  "Source": "https://www.wireisrael.com/news/estee-lauder-advanced-night-21",
+  "Status": "Trending",
+  "Category": "Skincare",
+  "Brand": "Estée Lauder",
+  "Link": "https://www.esteelauder.ca/product/26389/146360/product-catalog/skincare/toner-treatment-lotion/advanced-night-repair/recovery-treatment-essencetreatment-lotion",
+  "Product": "Advanced Night Repair Recovery Treatment Essence with Bio-Exosome",
+  "Routine step": "5 Essence"
  }
 ]
